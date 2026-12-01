@@ -242,5 +242,5 @@ List of changes in the listener interfaces since 2.8.0 when they were introduced
 +-----------------+--------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
 | 3.2.0           | ``on_task_instance_skipped``               | New listener method added to the interface                                                                                    |
 +-----------------+--------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
-| 3.3.0           | ``on_dag_skipped_intervals``               | New listener method added; fires when a Dag with ``catchup=False`` skips scheduled intervals                                  |
+| 3.5.0           | ``on_dag_skipped_intervals``               | New listener method added; fires when a Dag with ``catchup=False`` skips scheduled intervals                                  |
 +-----------------+--------------------------------------------+-------------------------------------------------------------------------------------------------------------------------------+
